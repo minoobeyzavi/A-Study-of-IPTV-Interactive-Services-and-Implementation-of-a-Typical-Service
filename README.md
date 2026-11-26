@@ -176,15 +176,15 @@ Management of Digital Streams: The setup, teardown, and control of VoD streaming
 
 A graphical illustration showing the steps associated with establishing an IP-VoD stream between a client IP set-top box and a backend VoD server is shown in the figure above and explained in the following sections.
 
-Start communication with the CA System—On receipt of a request from the IP set-top box, the server software communicates with the CA system to determine if the IPTV subscriber has been authorized to view the requested IP VoD asset.
+**Start communication with the CA System:** On receipt of a request from the IP set-top box, the server software communicates with the CA system to determine if the IPTV subscriber has been authorized to view the requested IP VoD asset.
 
-Identify appropriate IP-VoD Server—Once authorization has been verified, the software identifies a suitable VoD server cluster to fulfill the request. The location of this server or cluster of servers will depend on the IP subnet of the requesting set-top box.
+**Identify appropriate IP-VoD Server:** Once authorization has been verified, the software identifies a suitable VoD server cluster to fulfill the request. The location of this server or cluster of servers will depend on the IP subnet of the requesting set-top box.
 
-Send encryption keys across network—Once the server cluster has been allocated, the backend software or the CA system sends a decryption key to the IP set-top box to facilitate decryption of the IP VoD content.
+**Send encryption keys across network:** Once the server cluster has been allocated, the backend software or the CA system sends a decryption key to the IP set-top box to facilitate decryption of the IP VoD content.
 
-Send IP parameters—IP transport protocol parameters and the IP address of the VoD server is also sent to the IP set-top box.
+**Send IP parameters:** IP transport protocol parameters and the IP address of the VoD server is also sent to the IP set-top box.
 
-IP VoD streaming commences—Bandwidth is allocated and streaming of the IP VoD asset commences. The IP set-top box uses a protocol called Real-Time Streaming Protocol (RTSP) to manage the flow of the stream.
+**IP VoD streaming commences:** Bandwidth is allocated and streaming of the IP VoD asset commences. The IP set-top box uses a protocol called Real-Time Streaming Protocol (RTSP) to manage the flow of the stream.
 
 While the stream is live on the network, it is the responsibility of the server software to ensure that if a fault occurs that the fail over system is activated and the stream continues without interruption.
 
@@ -505,11 +505,11 @@ IPTV providers often supply a wireless keyboard with a remote control so that a 
 ##### Characteristic Description
 
 TV audience<br>
-The TV audience is culturally, intellectually, and technically diverse;
-age profile encompasses all ages—from the very young to the very old;
-uses the TV principally for entertainment purposes;
-does not expect demanding interaction;
-has, on average, a low level of computer skills.
+* The TV audience is culturally, intellectually, and technically diverse;
+* age profile encompasses all ages—from the very young to the very old;
+* uses the TV principally for entertainment purposes;
+* does not expect demanding interaction;
+* may have a low level of computer skills.
 
 Distance from TV<br>
 A TV viewer views the TV at a distance of approximately three to four and a half meters (10--15 ft). Everything displayed on screen should be large enough for viewers to see from a 5 m distance. Font size should be at least 18 point and screen elements should be arranged well spatially, to create a cleaner and clearer screen.
