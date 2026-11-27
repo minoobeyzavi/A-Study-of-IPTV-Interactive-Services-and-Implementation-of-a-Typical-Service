@@ -523,9 +523,9 @@ A TV viewer uses a remote control and/or a wireless keyboard as navigational dev
 ##### Using a PC Characteristic Description
 
 PC users<br>
-PC users use the PC mainly for information and communication (often work-oriented);
-expect lots of text, complexities, and problems;
-often expect to wait for something to download;
+PC users use the PC mainly for information and communication (often work-oriented);<br>
+expect lots of text, complexities, and problems;<br>
+often expect to wait for something to download;<br>
 have moderate to high computer-skill levels.
 
 Distance from PC<br>
@@ -568,8 +568,8 @@ Such artifacts do not appear on computer monitors. If the chrominance difference
 Minimizing Color Problems By eliminating chroma crawl IPTV content creators restrict their choice in colors. However in many cases, it is sufficient to just minimize the effect. Minimizing chroma crawl means reducing the chrominance distance between adjacent colors. This is possible by replacing vivid colors with pastel relatives, for example. In addition to chroma crawl there are other TV-generated color problems to consider:
 
 **Hot colors:** To reduce the over-vibrant appearance of colors, reduce saturation by 80 to 85%.
-Bleeding—Bleeding can occur with either a composite or a S-video signal.
-Adjoining colors appear to bleed into each other. Bleeding can be remedied in the same way as chroma crawl.
+
+**Bleeding:** Bleeding can occur with either a composite or a S-video signal. Adjoining colors appear to bleed into each other. Bleeding can be remedied in the same way as chroma crawl.
 
 **Moiré effect:** Moiré patterns occur with interlaced scanning when contrasting colors (like, black and white in a herringbone pattern) appear in close proximity. Moiré effects vary depending on colors. The area around the pattern can produce a shimmering effect or it could produce a red glow, for example. It is possible to avoid Moiré effects by avoiding detailed patterns.
 
