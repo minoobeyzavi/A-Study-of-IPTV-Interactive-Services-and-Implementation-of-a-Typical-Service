@@ -522,11 +522,11 @@ A TV viewer uses a remote control and/or a wireless keyboard as navigational dev
 
 ##### Using a PC Characteristic Description
 
-PC users<br>
-PC users use the PC mainly for information and communication (often work-oriented);<br>
-expect lots of text, complexities, and problems;<br>
-often expect to wait for something to download;<br>
-have moderate to high computer-skill levels.
+PC users
+* PC users use the PC mainly for information and communication (often work-oriented).
+* Expect lots of text, complexities, and problems.
+* Often expect to wait for something to download.
+* Have moderate to high computer-skill levels.
 
 Distance from PC<br>
 The PC user is usually about half a meter (2 ft) from his or her PC.
