@@ -160,8 +160,7 @@ In addition to a high capacity two-way broadband network, the deployment of IP-V
 
 We explore these technology blocks in the following subsections.
 
-IP-VoD Streaming Servers
-
+IP-VoD Streaming Servers<br>
 In addition to the various processes that are executed in IPTV data centers, namely, encoding, multiplexing, and modulation, a number of high capacity computer servers are also installed to allow the delivery of IP-VoD services to various types of IPTVCDs. The main function of these VoD streaming servers is to retrieve and deliver on demand video content to a distribution network.
 
 IP VoD servers are built using standard off-the-shelf computer and electronic components. Lots of processing power, fast input/output (I/O) systems, and large amounts of storage space are the main hardware characteristics of VoD streaming servers. Fortunately, for IPTV service providers the prices for these components continue to fall, while their capacities are continuing to rise. A video server typically includes redundant components such as power supplies, hot swappable hard drives and multiple CPUs. It acquires VoD assets from a number of content sources and is typically able to handle a range of different types of compression formats including MPEG-2, H.264/AVC, and VC-1. A Gigabit Ethernet output provides connectivity to the access network.
@@ -219,16 +218,14 @@ The backoffice software is responsible for ensuring the integrity of this metada
 
 IP VoD servers typically use the Real-time Transport Protocol (RTP) and Real-time Control Protocol (RTCP) to stream video data to an IPTVCD. The Real-Time Streaming Protocol is subsequently used to control these streams. The following sections give a brief overview of these three protocols when used in an IPTV infrastructure.
 
-Overview of RTP and RTCP
-
+Overview of RTP and RTCP<br>
 As the name suggests RTP is a native part of the IP suite of communication protocols. It was published as a standard by the ITU-T and has been specifically designed to carry signals for a wide range of realtime applications.
 
 In addition to IPTV there are several other applications that use the RTP protocol ranging from video conferencing to VoIP. Applications that run RTP usually do so on top of the UDP and IP protocol layers. This is because RTP provides appropriate QoS mechanisms and is able to recover from problems that go undetected by UDP.
 
 RTCP or the control part of RTP monitors the quality of real-time IPTV services. Its main function is to work with protocols such as UDP to provide feedback information to the IPTV data center systems about the quality of data delivery and reception. The types of feedback information ranges from how many IPTV packets were lost while traversing the network to delays in the delivery of IPTV packets.
 
-RTSP Overview 
-
+RTSP Overview<br>
 Real-Time Streaming Protocol is an application level protocol belonging to the IP communication model that enables IPTVCDs to establish and control the flow of IPTV streams. The specification for RTSP was published in 1998 and can be found in RFC 2326. It allows IPTVCDs to issue VCR style commands to an IPTV streaming server. The figure below shows how these protocols interact with each other.
 
 
@@ -395,8 +392,7 @@ This system was established in the late 1990s by the FCC and alerts people of da
 
 As shown in the figure below, implementation involves the installation of a standalone FCC Type-Certified EAS receiver and character generator at the IPTV data center.
 
-IPTV based EAS network components
-
+IPTV based EAS network components<br>
 Once this device is live on the network, it is possible to automatically send text and digitized audio based EAS alert messages to IPTV end users.
 
 </br><div id="DVR" align="center"><img src="https://github.com/minoobeyzavi/Review-of-IPTV-Interactive-Services-and-Implementation-of-a-Typical-Service/blob/master/Images/DVR.png" width="400"></div>
@@ -409,7 +405,7 @@ A hard disk needs to be incorporated into the IP set-top box to support DVR func
 ##### IP Set-Top DVRs
 The IP set-top DVR category may be subdivided primarily into standalone and multi-room devices.
 
-Stand-Alone IP Set-Top DVRs <br>
+Stand-Alone IP Set-Top DVRs<br>
 IP DVR set-top boxes serve as a media hub when connected to an in-home networking system and allow IPTV subscribers to:
 * Pause and rewind live programming
 * Record shows and movies on the set-top hard drive
@@ -533,7 +529,8 @@ The PC user is usually about half a meter (2 ft) from his or her PC.
 
 Along with high resolution and a picture that adheres to the edges of the computer monitor, the screen allows for a lot of detail. The standard text size is 11 point. PC content PC users are used to static, clear, and often colorful display of content in Web pages. There are few restrictions to color or color combinations. PC Web pages generally consist of menus, sub, and drop-down menus; lots of text in 11 point font, vertical and horizontal scroll bars, numerous hyperlinks, search features, crisp graphics, and audio and video requiring plug-ins Navigational devices Usually have a keyboard and mouse as navigational tools or similar equivalents.
 
-PC setting Many PC users are accustomed to viewing Web pages in a focused setting such as in a home or work office while sitting on a “hard” chair, at a desk (often both are ergonomically designed).
+PC setting<br>
+Many PC users are accustomed to viewing Web pages in a focused setting such as in a home or work office while sitting on a “hard” chair, at a desk (often both are ergonomically designed).
 
 ##### TV setting
 
@@ -577,7 +574,7 @@ Minimizing Color Problems By eliminating chroma crawl IPTV content creators rest
 
 **Flickering:** Flickering is caused because TV displays are interlaced. Without a flicker filter, a thin horizontal line just one-pixel thick would appear to flicker on and off. Horizontal lines should be at least 2 pixels in width. Similarly, horizontal edges between two contrasting colors would pulsate.
 
-There is a gradual move across the world from old analog TV sets toward digital and high definition televisions, which deliver better picture, sound, and overall stability. Eventually there will be global deployment of these. When this happens the development of Web pages for IPTV Web portals will become more straightforward. Until that happens, content creators will need to comply with the various guidelines outlined above. From a market demand perspective, TV viewers are more accustomed to watching TV than viewing a Web page on its screens. However, this author is more optimistic than ever that the concept of walled gardens will eventually catch on and firmly believes that IPTV will act as a catalyst for increasing the popularity of this application.
+There has been a move across the world from old analog TV sets toward digital and high definition televisions, which deliver better picture, sound, and overall stability. Eventually there will be global deployment of these. When this happens the development of Web pages for IPTV Web portals will become more straightforward. Until that happens, content creators will need to comply with the various guidelines outlined above. From a market demand perspective, TV viewers are more accustomed to watching TV than viewing a Web page on its screens. However, this author is more optimistic than ever that the concept of walled gardens will eventually catch on and firmly believes that IPTV will act as a catalyst for increasing the popularity of this application.
 
 </br><div id="IM" align="center"><img src="https://github.com/minoobeyzavi/Review-of-IPTV-Interactive-Services-and-Implementation-of-a-Typical-Service/blob/master/Images/Messaging.png" width="400"></div>
 
