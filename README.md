@@ -682,7 +682,11 @@ We should note that in addition to the web server and the weather application, w
 
 
 ## Commercial Innovation Strategies and Implementation Patterns in Interactive Services
- 1. Adding supplemental features to existing services
+### 1. Adding supplemental features to existing services
+When we combine interactive and innovative features with existing services, it transforms the experience for the end-user by creating a new sense of engagement. It can also help make the experience more personalized and accessible for a wide range of user groups.
+
+Another benefit of adding supplemental features is that it is easier to implement and market these services since the existing platform is already being used and is known by its intended audience. In this case, implementation simply requires backend development and updating the existing software on the end-users device or account.
+
  2. New interaction-based services
  3. Side-mode integration of existing services
  4. Personalization & thematic specialization of existing services
