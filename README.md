@@ -1,6 +1,8 @@
 # A Study of IPTV Interactive Services and Implementation of a Typical Service
 
-![Status](https://img.shields.io/badge/status-active%20development-blue) ![Python](https://img.shields.io/badge/python-3.12%2B-blue?logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/status-active%20development-blue) ![Python](https://img.shields.io/badge/python-3.12%2B-blue?logo=python&logoColor=white) ![Origin](https://img.shields.io/badge/Origin-CS_Undergraduate_Thesis-slate?style=flat)
+
+Originally developed in C# as my B.S. Computer Science thesis, this project is being modernized in Python to explore real-time, context-aware content delivery.
 
 <div align="center"><img src="https://github.com/minoobeyzavi/Review-of-IPTV-Interactive-Services-and-Implementation-of-a-Typical-Service/blob/master/Images/AppleTV.png" width="1000"></div>
 
