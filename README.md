@@ -692,10 +692,16 @@ When we combine interactive and innovative features with existing services, it t
 
 Another benefit of adding supplemental features is that it is easier to implement and market these services since the existing platform is already being used and is known by its intended audience. In this case, implementation simply requires backend development and updating the existing software on the end-users device or account.
 
- 2. New interaction-based services
- 3. Side-mode integration of existing services
- 4. Personalization & thematic specialization of existing services
- 5. Appending content-oriented interactions to existing services
+### 2. New interaction-based services
+
+
+### 3. Side-mode integration of existing services
+
+
+### 4. Personalization & thematic specialization of existing services
+
+
+### 5. Appending content-oriented interactions to existing services
 
 
 ## References
