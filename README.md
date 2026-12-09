@@ -699,7 +699,9 @@ Another benefit of adding supplemental features is that it is easier to implemen
 
 
 ### 4. Personalization & thematic specialization of existing services
+Giving the users a canvas and tools to desing their own viewing experience may be the best way to create interaction. The audience can build their own personal mix of content, channels, and customized features. This can be fun, informaitve and educational.
 
+There is tremendous opportunity for users to incorporate their own content in a custom-built online community and even interact with their favorite content creators.
 
 ### 5. Appending content-oriented interactions to existing services
 
