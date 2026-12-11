@@ -692,18 +692,20 @@ When we combine interactive and innovative features with existing services, it t
 
 Another benefit of adding supplemental features is that it is easier to implement and market these services since the existing platform is already being used and is known by its intended audience. In this case, implementation simply requires backend development and updating the existing software on the end-users device or account.
 
+Features that complement the existing service.
+
+Appending content-oriented interactions to existing services.
+
 ### 2. New interaction-based services
 This strategy is about inventing new and creative ways for the user to interact with the platform.
 
 ### 3. Side-mode integration of existing services
-Adding an existing interactive service to the screen as a widget or side-bar to engance the viewing experience.
+Adding an existing interactive service to the screen as a widget or side-bar to enhance the viewing experience. In this format, the audience can display and interact with two or more services simultaneously. It is possible to watch on-demand video while checking the weather or monitoring the news, or even display a second video in the side-bar.
 
 ### 4. Personalization & thematic specialization of existing services
-Giving the users a canvas and tools to desing their own viewing experience may be the best way to create interaction. The audience can build their own personal mix of content, channels, and customized features. This can be fun, informaitve and educational.
+Giving the users a canvas and tools to desing their own viewing experience may be the best way to create interaction. The audience can build their own personal mix of content, channels, and customized features. This can be fun, informative and educational.
 
 There is tremendous opportunity for users to incorporate their own content in a custom-built online community and even interact with their favorite content creators.
-
-### 5. Appending content-oriented interactions to existing services
 
 
 ## References
