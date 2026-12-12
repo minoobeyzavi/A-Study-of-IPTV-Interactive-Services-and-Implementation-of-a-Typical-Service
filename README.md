@@ -21,23 +21,25 @@ Deployment of interactive applications has occurred because a digital signal, wh
 In addition to allowing subscribers to watch linear video programming, IPTV brings Web-like interactivity to the traditional TV viewing experience. It allows service providers to differentiate their offerings from traditional television services. For consumers it allows them to view hundreds of channels, simultaneously record TV material, and access a range of interactive TV services.
 
 ### Types of Commercial Interactive Services
-##### <a href="#EPG"> 1. Electronic Programming Guide</a>
-##### <a href="#VoD"> 2. VoD</a>
-##### <a href="#Browsing"> 3. Browsing</a>
-##### <a href="#E-mail"> 4. E-mail</a>
-##### <a href="#CallerID"> 5. Caller ID</a>
-##### <a href="#Advertising"> 6. Advertising</a>
-##### <a href="#GoD"> 7. GoD</a>
-##### <a href="#EAS"> 8. EAS</a>
-##### <a href="#DVR"> 9. DVR</a>
-##### <a href="#WGP"> 10. Walled Garden Portal</a> 
-##### <a href="#IM"> 11. Instant Messaging</a>
-##### <a href="#Commerce"> 12. IPTV-Commerce</a>
-##### <a href="#Social"> 13. Social Networking</a>
-##### <a href="#Localized"> 14. Localized Video Content</a>
-##### <a href="#Parental"> 15. Parental Control</a>
-##### <a href="#Personalized"> 16. Personalized Channels</a>
-##### <a href="#Weather"> 17. Weather Forcast</a>
+| Service | Description |
+| :--- | :--- |
+| ##### <a href="#EPG"> 1. Electronic Programming Guide</a> |
+| ##### <a href="#VoD"> 2. VoD</a> |
+| ##### <a href="#Browsing"> 3. Browsing</a> |
+| ##### <a href="#E-mail"> 4. E-mail</a> |
+| ##### <a href="#CallerID"> 5. Caller ID</a> |
+| ##### <a href="#Advertising"> 6. Advertising</a> | 
+| ##### <a href="#GoD"> 7. GoD</a> |
+| ##### <a href="#EAS"> 8. EAS</a> |
+| ##### <a href="#DVR"> 9. DVR</a> |
+| ##### <a href="#WGP"> 10. Walled Garden Portal</a> |
+| ##### <a href="#IM"> 11. Instant Messaging</a> |
+| ##### <a href="#Commerce"> 12. IPTV-Commerce</a> | 
+| ##### <a href="#Social"> 13. Social Networking</a> |
+| ##### <a href="#Localized"> 14. Localized Video Content</a> |
+| ##### <a href="#Parental"> 15. Parental Control</a> |
+| ##### <a href="#Personalized"> 16. Personalized Channels</a> |
+| ##### <a href="#Weather"> 17. Weather Forecast</a> |
 
 Interactive television will provide genuinely useful applications that enhance the overall user experience of IPTV. Interactive services must be seen as part of the overall infrastructure of delivering television – not just a bolt on.
 
