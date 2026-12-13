@@ -23,23 +23,23 @@ In addition to allowing subscribers to watch linear video programming, IPTV brin
 ### Types of Commercial Interactive Services
 | Service | Description |
 | :--- | :--- |
-| ##### <a href="#EPG"> 1. Electronic Programming Guide</a> |
-| ##### <a href="#VoD"> 2. VoD</a> |
-| ##### <a href="#Browsing"> 3. Browsing</a> |
-| ##### <a href="#E-mail"> 4. E-mail</a> |
-| ##### <a href="#CallerID"> 5. Caller ID</a> |
-| ##### <a href="#Advertising"> 6. Advertising</a> | 
-| ##### <a href="#GoD"> 7. GoD</a> |
-| ##### <a href="#EAS"> 8. EAS</a> |
-| ##### <a href="#DVR"> 9. DVR</a> |
-| ##### <a href="#WGP"> 10. Walled Garden Portal</a> |
-| ##### <a href="#IM"> 11. Instant Messaging</a> |
-| ##### <a href="#Commerce"> 12. IPTV-Commerce</a> | 
-| ##### <a href="#Social"> 13. Social Networking</a> |
-| ##### <a href="#Localized"> 14. Localized Video Content</a> |
-| ##### <a href="#Parental"> 15. Parental Control</a> |
-| ##### <a href="#Personalized"> 16. Personalized Channels</a> |
-| ##### <a href="#Weather"> 17. Weather Forecast</a> |
+| <a href="#EPG"> 1. Electronic Programming Guide</a> | An interface application that allows subscribers to navigate through (preview, select, and connect to) various types of IP and interactive TV services. |
+| <a href="#VoD"> 2. VoD</a> |
+| <a href="#Browsing"> 3. Browsing</a> |
+| <a href="#E-mail"> 4. E-mail</a> |
+| <a href="#CallerID"> 5. Caller ID</a> |
+| <a href="#Advertising"> 6. Advertising</a> | 
+| <a href="#GoD"> 7. GoD</a> |
+| <a href="#EAS"> 8. EAS</a> |
+| <a href="#DVR"> 9. DVR</a> |
+| <a href="#WGP"> 10. Walled Garden Portal</a> |
+| <a href="#IM"> 11. Instant Messaging</a> |
+| <a href="#Commerce"> 12. IPTV-Commerce</a> | 
+| <a href="#Social"> 13. Social Networking</a> |
+| <a href="#Localized"> 14. Localized Video Content</a> |
+| <a href="#Parental"> 15. Parental Control</a> |
+| <a href="#Personalized"> 16. Personalized Channels</a> |
+| <a href="#Weather"> 17. Weather Forecast</a> |
 
 Interactive television will provide genuinely useful applications that enhance the overall user experience of IPTV. Interactive services must be seen as part of the overall infrastructure of delivering television – not just a bolt on.
 
