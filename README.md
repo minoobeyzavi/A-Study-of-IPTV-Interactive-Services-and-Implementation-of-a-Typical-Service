@@ -24,7 +24,7 @@ In addition to allowing subscribers to watch linear video programming, IPTV brin
 | Service | Description |
 | :--- | :--- |
 | <a href="#EPG"> 1. Electronic Programming Guide</a> | An interface application that allows subscribers to navigate through (preview, select, and connect to) various types of IP and interactive TV services. |
-| <a href="#VoD"> 2. VoD</a> |
+| <a href="#VoD"> 2. VoD</a> | A service that allows subscribers to select and download video content over an IP network in downloadable or streaming format. |
 | <a href="#Browsing"> 3. Browsing</a> |
 | <a href="#E-mail"> 4. E-mail</a> |
 | <a href="#CallerID"> 5. Caller ID</a> |
