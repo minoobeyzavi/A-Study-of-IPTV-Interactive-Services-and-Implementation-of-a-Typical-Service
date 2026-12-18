@@ -296,6 +296,18 @@ Note that in addition to the above technologies, a high speed and resilient conn
 </br>
 <div id="E-mail" align="center"><img src="https://github.com/minoobeyzavi/Review-of-IPTV-Interactive-Services-and-Implementation-of-a-Typical-Service/blob/master/Images/Email.png" width="400"></div>
 
+
+**Update:** Web browsing directly on a television still exists, though it has largely shifted from legacy IPTV set-top boxes to built-in Smart TV browsers and streaming sticks.
+If you are looking to browse the regular internet on your TV screen today, there are three main ways it is handled:
+* Built-in Smart TV Browsers: Most modern smart TVs include a pre-installed browser, such as Samsung Internet on Tizen TVs, the web browser on LG webOS, or BrowseHere on Google TV and Android TV platforms.
+* Streaming Devices: Standalone streaming sticks like the Amazon Fire TV Stick offer dedicated browsers like Amazon Silk, while Android-based boxes (like Nvidia Shield or Onn) allow you to sideload standard browsers like Chrome or Firefox, or download TV-optimized browsers like TV Bro from the app store.
+* Legacy IPTV Set-Top Boxes (STBs): Traditional carrier IPTV boxes (such as older AT&T U-verse or telecom-provided boxes) that featured rudimentary "walled-garden" web portals have mostly been phased out in favor of app-based streaming. However, third-party IPTV boxes (like MAG, Formuler, or Android-based STBs) still include basic built-in web browsers.
+Key Limitations to Expect:
+* Navigation: Typing URLs and clicking links with a standard TV remote D-pad is slow; pairing a cheap wireless keyboard with a built-in trackpad makes the experience much smoother.
+* Performance & Compatibility: TV processors have limited memory, meaning heavy websites may lag, crash, or fail to load modern web scripts properly.
+* Platform Exclusions: Certain streaming platforms—most notably Apple TV and Roku—do not offer native web browsers at all, requiring you to use AirPlay or screen mirroring from a phone or computer instead.
+
+
 ### 4. IPTV E-Mail
 
 From the earliest days of society people have used various systems and technologies to communicate with each other. With the recent explosion of the Internet, the most popular means of communicating between computers is electronic mail (e-mail). With the advent of IPTV, e-mail is now poised to enter the living room.
